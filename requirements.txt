@@ -1,0 +1,19 @@
+# Core Framework
+streamlit>=1.28.0
+
+# Vector Database (with built-in ONNX embeddings - no PyTorch needed!)
+chromadb>=0.4.0
+onnxruntime>=1.14.0
+
+# LLM APIs (no local models)
+groq>=0.4.0
+openai>=1.0.0
+
+# PDF Processing
+PyPDF2>=3.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Note: This version avoids PyTorch/transformers for Windows compatibility
+# ChromaDB uses ONNX runtime for embeddings which works without PyTorch DLLs
